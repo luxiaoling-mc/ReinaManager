@@ -337,7 +337,7 @@ export const handleDirectory = async (droppedPath?: string) => {
 		filters: [
 			{
 				name: t("utils.handleDirectory.executable"),
-				extensions: ["exe", "bat", "cmd"],
+				extensions: ["exe", "bat", "cmd", "xp3"],
 			},
 			{
 				name: t("utils.handleDirectory.allFiles"),
@@ -356,7 +356,7 @@ export const handleDirectory = async (droppedPath?: string) => {
  */
 export const isExecutableFile = (filePath: string): boolean => {
 	const ext = extname(filePath).toLowerCase();
-	return [".exe", ".bat", ".cmd"].includes(ext);
+	return [".exe", ".bat", ".cmd", ".xp3"].includes(ext);
 };
 
 /**
